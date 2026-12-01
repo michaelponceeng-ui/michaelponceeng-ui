@@ -38,22 +38,24 @@
 
 ## Proyectos destacados
 
-<p align="center">
+<div align="center">
   <a href="https://github.com/bradbermeo456-ui/Proyecto_Primer_Parcial_Grupal-Daw">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=bradbermeo456-ui&repo=Proyecto_Primer_Parcial_Grupal-Daw&theme=transparent&hide_border=true&title_color=E76F51&icon_color=E76F51" alt="Proyecto grupal: Planificador semanal de estudio" />
+    <img src="https://img.shields.io/badge/Planificador%20semanal-Ver%20proyecto-E76F51?style=for-the-badge&logo=github&logoColor=white" alt="Abrir proyecto Planificador semanal de estudio" />
   </a>
   <a href="https://github.com/michaelponceeng-ui/Proyecto-Final-Grupo">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=michaelponceeng-ui&repo=Proyecto-Final-Grupo&theme=transparent&hide_border=true&title_color=E76F51&icon_color=E76F51" alt="Proyecto final grupal" />
+    <img src="https://img.shields.io/badge/Proyecto%20final%20grupal-Ver%20repositorio-171717?style=for-the-badge&logo=github&logoColor=white" alt="Abrir repositorio Proyecto Final - Grupo" />
   </a>
-</p>
+</div>
 
 ### 🌐 Planificador semanal de estudio
+
 Proyecto académico desarrollado en equipo para la asignatura Desarrollo de Aplicaciones Web. Incluye una interfaz para organizar actividades y metas de estudio.
 
 **[Ver proyecto en GitHub](https://github.com/bradbermeo456-ui/Proyecto_Primer_Parcial_Grupal-Daw)** · **[Visitar sitio web](https://planificadordeestudioug.netlify.app)**
 
 ### 📁 Proyecto Final - Grupo
-Espacio de trabajo académico para organizar, desarrollar y documentar los avances de un proyecto colaborativo.
+
+Proyecto académico desarrollado para la asignatura **Construcción de Software**, donde organizamos y documentamos los avances del trabajo colaborativo.
 
 **[Ver repositorio](https://github.com/michaelponceeng-ui/Proyecto-Final-Grupo)**
 
@@ -68,8 +70,12 @@ Además del mundo del software, trabajo en **MSP Import EC**, un emprendimiento 
 ## Mi actividad en GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=michaelponceeng-ui&show_icons=true&theme=transparent&hide_border=true&title_color=E76F51&icon_color=E76F51&rank_icon=github" alt="Estadísticas de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=michaelponceeng-ui&layout=compact&theme=transparent&hide_border=true&title_color=E76F51" alt="Lenguajes más utilizados" />
+  <a href="https://github.com/michaelponceeng-ui?tab=overview">
+    <img src="https://img.shields.io/badge/Actividad%20de%20GitHub-Ver%20mi%20perfil-E76F51?style=for-the-badge&logo=github&logoColor=white" alt="Ver actividad de GitHub" />
+  </a>
+  <a href="https://github.com/michaelponceeng-ui?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositorios-Explorar%20proyectos-171717?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositorios" />
+  </a>
 </div>
 
 ---
